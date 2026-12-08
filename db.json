@@ -26,46 +26,7 @@
     }
   ],
   "requests": [
-    {
-      "name": "Darya Rak",
-      "phone": "675675",
-      "id": "oJtWPAEs_yQ"
-    },
-    {
-      "name": "Darya Rak",
-      "phone": "235235",
-      "id": "KI-auzLXQmY"
-    },
-    {
-      "name": "Darya Rak",
-      "phone": "675675",
-      "id": "-eeizGHd0jo"
-    },
-    {
-      "name": "енкуен",
-      "phone": "3252",
-      "id": "265Rwbo4Sj0"
-    },
-    {
-      "name": "Darya Rak",
-      "phone": "qefq",
-      "id": "ln4ShfyazuE"
-    },
-    {
-      "name": "Kolyma",
-      "phone": "88005553535",
-      "id": "ylXpDxfA7Qo"
-    },
-    {
-      "name": "qewfwf",
-      "phone": "qefq",
-      "id": "uj6WzTmLZLc"
-    },
-    {
-      "name": "egse",
-      "phone": "3242523",
-      "id": "ggb45Jp4Zkk"
-    }
+    
   ],
   "$schema": "./node_modules/json-server/schema.json"
 }
